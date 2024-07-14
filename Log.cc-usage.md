@@ -1,4 +1,4 @@
-*Welcome to the log.cc wiki!*
+> Welcome to the log.cc wiki!
 
 ## Usage
 > [!NOTE]
