@@ -8,11 +8,15 @@
 
 ### Setting the log level
 
-You can use the `set_log_level` function.
+You can use the `setLogLevel` function.
 > ##### Example
-> `l.set_log_level(WARNING);`
+> `l.setLogLevel(WARNING);`
 > 
 > Now only log message which are more important than (or as important as) Warning will me shown.
+
+### Getting the log level
+Use function `getLogLevel`.
+- Return value: int
 
 ### Disable
 
@@ -25,10 +29,10 @@ To enable the logger again, use the `enable` function.
 > Sometimes, it's necessary to disable the terminal log output *(especially when developing a GUI app, users don't want to see a terminal with plenty of messages)*.
 
 ```cpp
-l.disable_terminal_output();
+l.disableTerminalOutput();
 ```
 
-To enable terminal output again, use the `enable_terminal_output` function.
+To enable terminal output again, use the `enableTerminalOutput` function.
 
 ### More info
 
