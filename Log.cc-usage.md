@@ -34,6 +34,18 @@ l.disableTerminalOutput();
 
 To enable terminal output again, use the `enableTerminalOutput` function.
 
+### Automatically generate a filename
+Use function `generateFilename`
+> #### Arguments
+> - `string name`:
+>> The name of your application, "log" by default
+> - `string filenameExtension`:
+>> The filename extension for your log file, "txt" by default.
+>> Note that you don't have to include a dot in it.
+>> Filename extensions do not matter for Unix-like Operating Systems.
+>> However, it will be greate to customize your own filename extension, 
+>> you may want something like ".log" instead of ".txt".
+
 ### More info
 
 You can view `log.cc` and `log.h` in the `src/` dir.
